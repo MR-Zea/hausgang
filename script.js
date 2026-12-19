@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     const serverIp = 'hausnetwork.r.enzonic.dev';
-    const API_BASE_URL = 'http://node.bimxyz.my.id:3042';
+    const API_BASE_URL = 'https://stars-cuisine-workshop-hindu.trycloudflare.com/';
 
     // Toggle Menu Mobile
     const menuToggle = document.getElementById('menuToggle');
