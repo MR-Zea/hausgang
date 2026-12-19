@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote Server - #HAUS GANG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo-wrapper">
+            <img src="image_18.png" alt="#HAUS GANG Logo" class="navbar-logo">
+            <div class="logo-text">#HAUS<span>GANG</span></div>
+        </div>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="index.html#tentang">Tentang</a></li>
+                <li><a href="index.html#role">Role</a></li>
+                <li><a href="vote.html">Vote</a></li>
+                <li><a href="store.html" class="btn-nav">Store</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menuToggle">&#9776;</div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <span class="badge">AUTO REWARD RCON</span>
+            <h1>VOTE <span>HAUS NETWORK</span></h1>
+            <p>Pastikan akunmu sedang <strong>ONLINE</strong> di <code>hausnetwork.r.enzonic.dev</code>, lalu masukkan gamertag dan tekan <strong>Submit &amp; Kirim Reward ke Game</strong> untuk mendapatkan <strong>5x Vote Key + 1.000 Money</strong>.</p>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="container">
+            <div class="vote-submit-card">
+                <h2>KLAIM REWARD <span>OTOMATIS</span></h2>
+                <p class="reward-summary">Hadiah: <strong>5x Vote Key</strong> + <strong>1.000 Money</strong></p>
+                <form id="voteRewardForm">
+                    <div class="input-group">
+                        <label for="voteUsername">Gamertag Minecraft (Harus Online di Server)</label>
+                        <input type="text" id="voteUsername" placeholder="Contoh: HausPlayer01 atau .PlayerBedrock" required>
+                    </div>
+
+                    <button type="submit" id="submitVoteBtn" class="btn btn-green full-width">Submit &amp; Kirim Reward ke Game</button>
+                </form>
+
+                <div id="voteNotice" class="message-box"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 <strong>#HAUS GANG</strong> Community &bull; IP: <code>hausnetwork.r.enzonic.dev</code></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

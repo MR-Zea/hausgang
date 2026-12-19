@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store - #HAUS GANG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo-wrapper">
+            <img src="image_18.png" alt="#HAUS GANG Logo" class="navbar-logo">
+            <div class="logo-text">#HAUS<span>GANG</span></div>
+        </div>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="index.html#tentang">Tentang</a></li>
+                <li><a href="index.html#role">Role</a></li>
+                <li><a href="vote.html">Vote</a></li>
+                <li><a href="store.html" class="btn-nav">Store</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menuToggle">&#9776;</div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <span class="badge">OFFICIAL STORE</span>
+            <h1>STORE <span>HAUS NETWORK</span></h1>
+            <p>Pilih rank atau item untuk mendukung perkembangan server <code>hausnetwork.r.enzonic.dev</code>.</p>
+        </div>
+    </section>
+
+    <section class="roles">
+        <div class="container">
+            <div class="card-grid">
+                <div class="card">
+                    <h3>VIP Rank</h3>
+                    <p class="price">Rp 15.000</p>
+                    <p>Prefix [VIP], akses kit VIP, dan tambahan slot sethome.</p>
+                    <button class="btn btn-green buy-btn" data-item="VIP Rank" data-price="Rp 15.000">Pilih Paket</button>
+                </div>
+                <div class="card">
+                    <h3>MVP Rank</h3>
+                    <p class="price">Rp 35.000</p>
+                    <p>Prefix [MVP], kit MVP, dan bonus Vote Key bulanan.</p>
+                    <button class="btn btn-red buy-btn" data-item="MVP Rank" data-price="Rp 35.000">Pilih Paket</button>
+                </div>
+                <div class="card">
+                    <h3>5x Vote Key Pack</h3>
+                    <p class="price">Rp 10.000</p>
+                    <p>Paket 5 kunci crate vote untuk membuka hadiah spesial.</p>
+                    <button class="btn btn-outline buy-btn" data-item="5x Vote Key Pack" data-price="Rp 10.000">Pilih Paket</button>
+                </div>
+            </div>
+
+            <div id="storeNotice" class="message-box"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 <strong>#HAUS GANG</strong> Community &bull; IP: <code>hausnetwork.r.enzonic.dev</code></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
